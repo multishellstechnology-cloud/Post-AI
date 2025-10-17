@@ -223,17 +223,17 @@ const HomePage = () => {
       <section className="py-20 px-6 bg-bg-secondary/50">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Built for Professionals and Agencies</h2>
-            <p className="text-xl text-text-secondary">Tailored solutions for every use case</p>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Built for Professionals and Agencies</h2>
+            <p className="text-xl text-gray-300">Tailored solutions for every use case</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {useCases.map((useCase, index) => (
               <Card key={index} className="bg-bg-secondary border border-border-subtle rounded-2xl p-8 hover:border-accent-primary transition-all duration-300 hover-lift">
-                <h3 className="text-2xl font-semibold mb-4">{useCase.title}</h3>
-                <p className="text-text-secondary mb-6 leading-relaxed">{useCase.description}</p>
+                <h3 className="text-2xl font-semibold mb-4 text-white">{useCase.title}</h3>
+                <p className="text-gray-300 mb-6 leading-relaxed">{useCase.description}</p>
                 <ul className="space-y-3">
                   {useCase.benefits.map((benefit, idx) => (
-                    <li key={idx} className="flex items-center gap-3 text-text-secondary">
+                    <li key={idx} className="flex items-center gap-3 text-gray-300">
                       <CheckCircle2 className="w-5 h-5 text-accent-primary flex-shrink-0" />
                       <span>{benefit}</span>
                     </li>
