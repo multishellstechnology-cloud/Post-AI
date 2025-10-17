@@ -326,30 +326,30 @@ const HomePage = () => {
             <div className="md:col-span-2">
               <div className="flex items-center gap-2 mb-4">
                 <Zap className="w-8 h-8 text-accent-primary" />
-                <span className="text-2xl font-bold">PostPilot AI</span>
+                <span className="text-2xl font-bold text-white">PostPilot AI</span>
               </div>
-              <p className="text-text-secondary leading-relaxed">
+              <p className="text-gray-300 leading-relaxed">
                 The ultimate LinkedIn automation platform powered by AI. Save time, grow your presence, and dominate your industry.
               </p>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">Product</h4>
-              <ul className="space-y-2 text-text-secondary">
+              <h4 className="font-semibold mb-4 text-white">Product</h4>
+              <ul className="space-y-2 text-gray-300">
                 <li><a href="#features" className="hover:text-accent-primary transition-colors">Features</a></li>
                 <li><a href="#pricing" className="hover:text-accent-primary transition-colors">Pricing</a></li>
                 <li><a href="#" className="hover:text-accent-primary transition-colors">Roadmap</a></li>
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold mb-4">Company</h4>
-              <ul className="space-y-2 text-text-secondary">
+              <h4 className="font-semibold mb-4 text-white">Company</h4>
+              <ul className="space-y-2 text-gray-300">
                 <li><a href="#" className="hover:text-accent-primary transition-colors">About</a></li>
                 <li><a href="#" className="hover:text-accent-primary transition-colors">Contact</a></li>
                 <li><a href="#" className="hover:text-accent-primary transition-colors">Privacy</a></li>
               </ul>
             </div>
           </div>
-          <div className="border-t border-border-subtle mt-12 pt-8 text-center text-text-muted">
+          <div className="border-t border-border-subtle mt-12 pt-8 text-center text-gray-400">
             <p>© 2025 PostPilot AI. All rights reserved.</p>
           </div>
         </div>
