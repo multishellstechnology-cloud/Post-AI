@@ -176,8 +176,8 @@ const HomePage = () => {
       <section id="features" className="py-20 px-6 bg-bg-secondary/50">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Everything You Need to Dominate LinkedIn</h2>
-            <p className="text-xl text-text-secondary">Powerful features designed to save you time and maximize your impact</p>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Everything You Need to Dominate LinkedIn</h2>
+            <p className="text-xl text-gray-300">Powerful features designed to save you time and maximize your impact</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, index) => (
@@ -185,8 +185,8 @@ const HomePage = () => {
                 <div className="w-16 h-16 bg-accent-bg rounded-xl flex items-center justify-center mb-6 text-accent-primary group-hover:bg-accent-primary group-hover:text-bg-primary transition-colors">
                   {feature.icon}
                 </div>
-                <h3 className="text-xl font-semibold mb-3">{feature.title}</h3>
-                <p className="text-text-secondary leading-relaxed">{feature.description}</p>
+                <h3 className="text-xl font-semibold mb-3 text-white">{feature.title}</h3>
+                <p className="text-gray-300 leading-relaxed">{feature.description}</p>
               </Card>
             ))}
           </div>
