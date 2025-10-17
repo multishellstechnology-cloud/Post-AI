@@ -197,8 +197,8 @@ const HomePage = () => {
       <section id="how-it-works" className="py-20 px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Get Started in 3 Simple Steps</h2>
-            <p className="text-xl text-text-secondary">From setup to automation in minutes</p>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Get Started in 3 Simple Steps</h2>
+            <p className="text-xl text-gray-300">From setup to automation in minutes</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {steps.map((step, index) => (
@@ -207,8 +207,8 @@ const HomePage = () => {
                   <div className="w-20 h-20 bg-accent-primary rounded-2xl flex items-center justify-center mx-auto text-3xl font-bold text-bg-primary">
                     {step.number}
                   </div>
-                  <h3 className="text-2xl font-semibold">{step.title}</h3>
-                  <p className="text-text-secondary leading-relaxed">{step.description}</p>
+                  <h3 className="text-2xl font-semibold text-white">{step.title}</h3>
+                  <p className="text-gray-300 leading-relaxed">{step.description}</p>
                 </div>
                 {index < steps.length - 1 && (
                   <div className="hidden md:block absolute top-10 left-[60%] w-[80%] h-0.5 bg-border-primary"></div>
