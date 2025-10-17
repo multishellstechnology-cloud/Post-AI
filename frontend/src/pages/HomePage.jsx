@@ -250,8 +250,8 @@ const HomePage = () => {
         <div className="container mx-auto max-w-4xl">
           <div className="bg-gradient-to-r from-bg-secondary to-bg-tertiary border border-border-subtle rounded-2xl p-12 text-center">
             <Globe className="w-16 h-16 text-accent-primary mx-auto mb-6" />
-            <h2 className="text-4xl font-bold mb-4">The Future is Multi-Platform</h2>
-            <p className="text-xl text-text-secondary leading-relaxed">
+            <h2 className="text-4xl font-bold mb-4 text-white">The Future is Multi-Platform</h2>
+            <p className="text-xl text-gray-300 leading-relaxed">
               We're expanding beyond LinkedIn. Coming soon: advanced poster generation features and seamless integrations 
               with Twitter, Instagram, and more platforms to power your entire social media strategy.
             </p>
