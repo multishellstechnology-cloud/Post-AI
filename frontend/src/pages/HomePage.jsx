@@ -263,8 +263,8 @@ const HomePage = () => {
       <section id="pricing" className="py-20 px-6 bg-bg-secondary/50">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Simple, Transparent Pricing</h2>
-            <p className="text-xl text-text-secondary">Choose the plan that fits your needs</p>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">Simple, Transparent Pricing</h2>
+            <p className="text-xl text-gray-300">Choose the plan that fits your needs</p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {pricingTiers.map((tier, index) => (
@@ -277,22 +277,22 @@ const HomePage = () => {
                   </div>
                 )}
                 <div className="text-center space-y-4">
-                  <h3 className="text-2xl font-bold">{tier.name}</h3>
-                  <p className="text-text-muted">{tier.description}</p>
+                  <h3 className="text-2xl font-bold text-white">{tier.name}</h3>
+                  <p className="text-gray-400">{tier.description}</p>
                   <div className="py-6">
-                    <span className="text-5xl font-bold">{tier.price}</span>
-                    <span className="text-text-muted">{tier.period}</span>
+                    <span className="text-5xl font-bold text-white">{tier.price}</span>
+                    <span className="text-gray-400">{tier.period}</span>
                   </div>
                   <Button className={`w-full py-6 rounded-xl text-lg font-semibold ${
                     tier.popular 
                       ? 'bg-accent-primary text-bg-primary hover:bg-accent-hover' 
-                      : 'bg-bg-tertiary border border-border-primary hover:border-accent-primary hover:bg-accent-bg'
+                      : 'bg-bg-tertiary text-white border border-border-primary hover:border-accent-primary hover:bg-accent-bg'
                   }`}>
                     Get Started
                   </Button>
                   <ul className="space-y-3 pt-6 text-left">
                     {tier.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-start gap-3 text-text-secondary">
+                      <li key={idx} className="flex items-start gap-3 text-gray-300">
                         <CheckCircle2 className="w-5 h-5 text-accent-primary flex-shrink-0 mt-0.5" />
                         <span>{feature}</span>
                       </li>
